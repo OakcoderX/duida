@@ -1,0 +1,51 @@
+{
+  "name": "duida",
+  "version": "0.1.0",
+  "description": "DuiDa (对打) — Multi-role structured debate framework for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "duida": "dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli/index.js",
+    "test": "vitest run",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "ai",
+    "multi-agent",
+    "debate",
+    "discussion",
+    "framework",
+    "llm",
+    "structured-output"
+  ],
+  "author": "OakcoderX",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OakcoderX/duida.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^13.0.0",
+    "yaml": "^2.7.0",
+    "chalk": "^5.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "optionalDependencies": {
+    "@google/genai": "^1.0.0",
+    "openai": "^4.80.0",
+    "@anthropic-ai/sdk": "^0.40.0"
+  }
+}
