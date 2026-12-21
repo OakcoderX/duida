@@ -121,4 +121,4 @@ The name **DuiDa** (对打) means "strike against" in Chinese — one word, thre
 
 ## License
 
-Apache-2.0
+The original project code and documentation in this revision are offered under [MITNC-1.0](LICENSE), a source-available license. Past distributions retain their Apache-2.0 terms. Third-party dependencies, including provider SDKs, retain their own licenses; this is not a change to which providers the application can call. [License scope](LICENSE_SCOPE.md).
